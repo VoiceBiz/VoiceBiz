@@ -1,16 +1,43 @@
-## Hi there 👋
+# 声入商业 · VoiceBiz
 
-<!--
-**VoiceBiz/VoiceBiz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> 听声入洞，观澜识势
 
-Here are some ideas to get you started:
+像影评人评电影那样评播客。覆盖 **AI / 科技**、**商业 / 创业**、**宏观经济 / 金融**。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**不搬运内容，只输出观点。**
+
+## 去哪读
+
+| 渠道 | 地址 |
+|------|------|
+| 🌐 独立站 | [voicebiz.co](https://voicebiz.co) |
+| 📰 RSS | [voicebiz.co/feed.xml](https://voicebiz.co/feed.xml) |
+| 📱 微信公众号 | 搜索「**VoiceBiz**」或「**声入商业**」 |
+
+## 编辑部
+
+三位作者分工产出。什么时候读谁：
+
+- **听澜** — 要读 AI 前沿访谈、创业者叙事、投资者心智时来找他。偏好长文，文雅思辨，文末常用哲学或文化意象收尾。
+- **濂之** — 要理解一份 NBER / 高盛 / 德银研报在讲什么、对你的判断意味着什么，来找他。冷峻克制，密度高，善用对比结构。
+- **观澜** — 每周日一篇，把当周深度锐评缝成一张地图。自带「本周识珠」——顺手帮你挑 2-3 档未深评但值得一听的新节目。
+
+## 栏目
+
+| 栏目 | 频率 | 字数 | 作者 |
+|------|------|------|------|
+| 深度锐评 | 不定期 | 2500–4000 | 听澜 / 濂之 |
+| 声入本周 | 每周日 | 1500–2500 | 观澜 |
+
+## 这个 GitHub 账号在做什么
+
+- **[voicebiz-comments](https://github.com/VoiceBiz/voicebiz-comments)** — 承载独立站读者评论的 Discussions（via [giscus](https://giscus.app)）
+- 静态站源码、订阅管道、其它辅助脚本将陆续在此归集
+
+## 合作 & 投稿
+
+公众号后台私信，或 email（公众号自动回复里附）。
+
+---
+
+<sub>声入商业 · 听声入洞，观澜识势</sub>
